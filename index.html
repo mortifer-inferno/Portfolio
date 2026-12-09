@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MORTIFER (Affan) — Web Developer Portfolio | Animated Websites, Stores & Booking Sites</title>
 <meta name="description" content="MORTIFER (Affan) is a web developer building animated, mobile-friendly websites: online stores, taxi and tour booking sites and IELTS learning platforms. See live projects and get in touch.">
-<meta name="keywords" content="MORTIFER web developer, mortifer web developer, MORTIFER portfolio, Affan web developer, hire MORTIFER, MORTIFER, mortifer, Affan, mortifer-inferno, mortifer-inferno github, web developer, freelance web developer, website designer, frontend developer, web developer portfolio, portfolio website, GSAP animation, animated website, responsive website design, custom website, landing page design, web design services, hire web developer, website developer India, e-commerce website, online store website, fashion store website, Modestia Dux, luxury fashion store, shopping cart website, taxi booking website, Kerala taxi, Kerala tour packages, Urban Cabs, Kochi cab, airport taxi Kerala, chauffeur car rental, cab booking website, IELTS coaching website, IELTS preparation, IELTS practice test, IELTS writing checker, study abroad consultant, study abroad website, visa checklist, Oltera Language Studio, language studio website, GitHub Pages website">
+<meta name="keywords" content="MORTIFER web developer, mortifer web developer, MORTIFER portfolio, Affan web developer, hire MORTIFER, MORTIFER, mortifer, Affan, mortifer-inferno, mortifer-inferno github, web developer, freelance web developer, website designer, frontend developer, web developer portfolio, portfolio website, GSAP animation, animated website, responsive website design, custom website, landing page design, web design services, hire web developer, website developer India, e-commerce website, online store website, fashion store website, Modestia Dux, luxury fashion store, shopping cart website, taxi booking website, Kerala taxi, Kerala tour packages, Urban Cabs, Kochi cab, airport taxi Kerala, chauffeur car rental, cab booking website, IELTS coaching website, IELTS preparation, IELTS practice test, IELTS writing checker, study abroad consultant, study abroad website, visa checklist, Oltera Language Studio, language studio website, GitHub Pages website, VOID 01 scroll experience, Neuronix robotics website, robotics website design, Three.js 3D website, interactive 3D website, 3D scroll experience, interactive 3D film, Noctis 3D film, GTA VI fan concept website">
 <meta name="author" content="MORTIFER (Affan)">
+<link rel="canonical" href="https://mortifer-inferno.github.io/">
+<meta property="og:url" content="https://mortifer-inferno.github.io/">
 <meta name="google-site-verification" content="R-SHiugMUBb0_GUMqrOgNwIX_E6ATP0AJtIbn6kDp38" />
 <meta name="application-name" content="MORTIFER Portfolio">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -25,7 +27,11 @@
 {"@type":"ItemList","name":"Projects by MORTIFER","itemListElement":[
 {"@type":"ListItem","position":1,"item":{"@type":"WebSite","name":"Modestia Dux","url":"https://mortifer-inferno.github.io/my-shop-demo-advanced","description":"Luxury fashion online store with categories, product options and a working cart."}},
 {"@type":"ListItem","position":2,"item":{"@type":"WebSite","name":"Urban Cabs","url":"https://mortifer-inferno.github.io/kayal-taxi","description":"Kerala taxi and tour-package website with reservation forms, curated routes and a vehicle fleet."}},
-{"@type":"ListItem","position":3,"item":{"@type":"WebSite","name":"Oltera Language Studio","url":"https://mortifer-inferno.github.io/oltera","description":"IELTS preparation and study abroad guidance with a timed reading test, writing checker and visa checklists."}}]}
+{"@type":"ListItem","position":3,"item":{"@type":"WebSite","name":"Oltera Language Studio","url":"https://mortifer-inferno.github.io/oltera","description":"IELTS preparation and study abroad guidance with a timed reading test, writing checker and visa checklists."}},
+{"@type":"ListItem","position":4,"item":{"@type":"WebSite","name":"VOID // 01","url":"https://mortifer-inferno.github.io/void/","description":"Cinematic scroll experience through an unknown, zero-gravity world."}},
+{"@type":"ListItem","position":5,"item":{"@type":"WebSite","name":"Neuronix","url":"https://mortifer-inferno.github.io/neuronix/","description":"Robotics company website with an interactive 3D robotic arm built with Three.js."}},
+{"@type":"ListItem","position":6,"item":{"@type":"WebSite","name":"GTA VI Intro (fan concept)","url":"https://mortifer-inferno.github.io/gta6-intro/","description":"Unofficial fan-made neon cinematic landing page concept."}},
+{"@type":"ListItem","position":7,"item":{"@type":"WebSite","name":"NOCTIS","url":"https://mortifer-inferno.github.io/noctis/","description":"Interactive 3D film experience you scroll through."}}]}
 ]}
 </script>
 <style>
@@ -200,6 +206,12 @@ footer a:hover{padding-left:10px;color:var(--a)}
 .dr.t{stroke-width:9}
 .fl{fill:url(#skg);fill-opacity:0}
 @media(max-width:820px){.skin{grid-template-columns:1fr;align-content:center;gap:10px}.sk{height:280vh}.skl h2{font-size:1.7rem}.cap{padding:8px 0}.cap small{display:none}}
+.insp{position:relative}
+.fi{position:absolute;width:64px;height:64px;pointer-events:none}
+.fi svg{width:100%;height:100%;overflow:visible}
+.ic{fill:none;stroke:var(--a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.ic.b{stroke:var(--b)}
+@media(max-width:820px){.fi{width:42px;height:42px}.fi.x{display:none}}
 .q{border-top:1px solid var(--line)}
 .q button{all:unset;cursor:pointer;display:flex;justify-content:space-between;width:100%;padding:24px 0;font-size:1.2rem;font-weight:700;box-sizing:border-box}
 .q button span{color:var(--a);font-size:1.6rem;transition:.3s}
@@ -223,12 +235,12 @@ footer a:hover{padding-left:10px;color:var(--a)}
 <div><a class="btn p mag" href="#work">See my work</a><a class="btn g mag" href="https://github.com/mortifer-inferno" target="_blank" rel="noopener">GitHub ↗</a></div>
 <div class="scroll">SCROLL ↓</div>
 </section>
-<div class="rows"><div class="row f" id="r1">MODESTIA DUX ✦ URBAN CABS ✦ OLTERA ✦ MODESTIA DUX ✦ URBAN CABS ✦ OLTERA ✦</div><div class="row" id="r2">DESIGN ✦ BUILD ✦ SHIP ✦ DESIGN ✦ BUILD ✦ SHIP ✦ DESIGN ✦ BUILD ✦ SHIP ✦</div></div>
+<div class="rows"><div class="row f" id="r1">MODESTIA DUX ✦ URBAN CABS ✦ OLTERA ✦ VOID ✦ NEURONIX ✦ GTA VI INTRO ✦ NOCTIS ✦ MODESTIA DUX ✦ URBAN CABS ✦ OLTERA ✦ VOID ✦ NEURONIX ✦ GTA VI INTRO ✦ NOCTIS ✦</div><div class="row" id="r2">DESIGN ✦ BUILD ✦ SHIP ✦ DESIGN ✦ BUILD ✦ SHIP ✦ DESIGN ✦ BUILD ✦ SHIP ✦</div></div>
 <section class="man" id="about"><p id="man">Every project starts as an empty page. I turn it into a store, a booking engine or a study platform, and I ship it for real. No templates, no shortcuts, just obsessive detail.</p></section>
-<div class="stats"><div class="stat"><b data-n="3">0</b><span>Live websites</span></div><div class="stat"><b data-n="3">0</b><span>Industries: fashion, travel, education</span></div><div class="stat"><b data-n="1">0</b><span>Builder behind all of it</span></div></div>
+<div class="stats"><div class="stat"><b data-n="7">0</b><span>Live websites</span></div><div class="stat"><b data-n="6">0</b><span>Worlds: fashion, travel, education, robotics, gaming, film</span></div><div class="stat"><b data-n="1">0</b><span>Builder behind all of it</span></div></div>
 <section class="sec story" id="story"><div class="tag">My story</div><h2>Hi, I’m Affan.</h2>
 <p>Online, I go by MORTIFER. I build websites from a completely blank page: the layout, the interactions, the details and the launch. Every project starts with one question: what should this feel like the moment someone lands on it?</p>
-<p>So far that has meant a quiet luxury fashion store, a chauffeured travel service across Kerala, and a language studio that helps students prepare for IELTS and study abroad. Three very different businesses, and each one got its own look, its own voice and its own tools.</p>
+<p>So far that has meant a quiet luxury fashion store, a chauffeured travel service across Kerala, a language studio that helps students prepare for IELTS, a robotics company site with a 3D arm that follows your cursor, and cinematic 3D scroll experiences. Very different worlds, and each one got its own look, its own voice and its own tools.</p>
 <p>I care about the parts people feel more than the parts they see: how a page loads, how a button responds, how a section appears as you scroll. That is where a website stops being a page and starts being an experience.</p>
 <p>I’m always learning, always shipping, and always looking for the next blank page.</p></section>
 <section class="sk" id="sketch"><div class="skin">
@@ -253,7 +265,7 @@ footer a:hover{padding-left:10px;color:var(--a)}
 <circle id="skr" cx="150" cy="270" r="14" fill="none" stroke="#ff5a36" stroke-width="3" opacity="0"/>
 <g id="skc"><path d="M0 0 L0 30 L9 22 L16 38 L23 34 L15 19 L27 19 Z" fill="#fff" stroke="#07070c" stroke-width="2" stroke-linejoin="round"/></g>
 </svg></div></section>
-<section class="sec" id="toolkit"><div class="tag">Toolkit</div><h2>What I build with.</h2><div class="tk"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP animation</span><span>Responsive layouts</span><span>Light &amp; dark themes</span><span>Shopping carts</span><span>Booking forms</span><span>On-page SEO</span><span>GitHub Pages hosting</span></div></section>
+<section class="sec" id="toolkit"><div class="tag">Toolkit</div><h2>What I build with.</h2><div class="tk"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>GSAP animation</span><span>Responsive layouts</span><span>Light &amp; dark themes</span><span>Shopping carts</span><span>Booking forms</span><span>On-page SEO</span><span>GitHub Pages hosting</span><span>Three.js 3D</span><span>Scroll storytelling</span></div></section>
 <div class="head" id="work"><div class="tag">Selected work</div><h2>Real sites. Live right now.</h2></div>
 <section class="hs"><div class="track" id="track">
 <article class="pan"><div class="pm" style="background:linear-gradient(135deg,#0B172E,#25508f)"><i>01</i><h4>Restraint, well made.</h4><p>A small collection of designer fashion, built to last.</p></div>
@@ -262,6 +274,14 @@ footer a:hover{padding-left:10px;color:var(--a)}
 <div class="pi"><small>TRAVEL · BOOKING</small><h3>Urban Cabs</h3><p>A Kerala taxi and tour-package site with a reservation form, five curated routes, a six-car fleet and search-optimised content.</p><div class="chips"><span>Booking form</span><span>Packages</span><span>SEO</span></div><a class="btn p mag" href="https://mortifer-inferno.github.io/kayal-taxi" target="_blank" rel="noopener">Visit live →</a></div></article>
 <article class="pan"><div class="pm" style="background:linear-gradient(135deg,#232323,#7a6234)"><i>03</i><h4>Language that opens doors.</h4><p>IELTS coaching and study abroad guidance.</p></div>
 <div class="pi"><small>EDUCATION · INTERACTIVE</small><h3>Oltera Language Studio</h3><p>An IELTS prep platform with a timed reading test, a Task 2 writing checker, visa checklists, study plans and 18 destinations.</p><div class="chips"><span>Timed test</span><span>Checklists</span><span>Light & dark</span></div><a class="btn p mag" href="https://mortifer-inferno.github.io/oltera" target="_blank" rel="noopener">Visit live →</a></div></article>
+<article class="pan"><div class="pm" style="background:linear-gradient(135deg,#050509,#1c3347)"><i>04</i><h4>Enter the unknown.</h4><p>A scroll through a world beyond measure.</p></div>
+<div class="pi"><small>IMMERSIVE · SCROLL STORY</small><h3>VOID // 01</h3><p>A cinematic scroll experience through an unknown, zero-gravity world, in four chapters from a colossal structure to a gate of light.</p><div class="chips"><span>Scroll story</span><span>Video scene</span><span>Cinematic</span></div><a class="btn p mag" href="https://mortifer-inferno.github.io/void/" target="_blank" rel="noopener">Visit live →</a></div></article>
+<article class="pan"><div class="pm" style="background:linear-gradient(135deg,#06141f,#0e7c9c)"><i>05</i><h4>Built to move.</h4><p>Intelligent robotics, in 3D.</p></div>
+<div class="pi"><small>ROBOTICS · 3D WEBSITE</small><h3>Neuronix</h3><p>A robotics company website with a 3D robotic arm that follows your cursor, live telemetry readouts, solutions, process, FAQ and a contact form.</p><div class="chips"><span>Three.js</span><span>3D scene</span><span>Interactive</span></div><a class="btn p mag" href="https://mortifer-inferno.github.io/neuronix/" target="_blank" rel="noopener">Visit live →</a></div></article>
+<article class="pan"><div class="pm" style="background:linear-gradient(135deg,#2a0845,#e0287f)"><i>06</i><h4>Welcome to Vice City.</h4><p>A neon-soaked cinematic landing page.</p></div>
+<div class="pi"><small>GAMING · FAN CONCEPT</small><h3>GTA VI Intro</h3><p>A neon, cinematic intro page for a game world, with a hero, a world section, story chapters and scroll-driven reveals.</p><div class="chips"><span>Landing page</span><span>Neon design</span><span>Scroll effects</span></div><p style="font-size:.8rem;margin-top:6px">Unofficial fan-made concept, not affiliated with Rockstar Games.</p><a class="btn p mag" href="https://mortifer-inferno.github.io/gta6-intro/" target="_blank" rel="noopener">Visit live →</a></div></article>
+<article class="pan"><div class="pm" style="background:linear-gradient(135deg,#0b0b14,#4a2390)"><i>07</i><h4>You are inside the image.</h4><p>An interactive 3D film.</p></div>
+<div class="pi"><small>3D · INTERACTIVE FILM</small><h3>NOCTIS</h3><p>An interactive 3D film you scroll through, descending into a synthetic world built from light, memory and impossible architecture.</p><div class="chips"><span>3D</span><span>Scroll story</span><span>Cinematic</span></div><a class="btn p mag" href="https://mortifer-inferno.github.io/noctis/" target="_blank" rel="noopener">Visit live →</a></div></article>
 </div></section>
 <section class="sec" id="services"><div class="tag">Services</div><h2>What I can build for you.</h2><div class="sg"><div class="sv"><b>01</b><h3>Storefronts</h3><p>Elegant online shops with product options and a smooth cart.</p></div><div class="sv"><b>02</b><h3>Booking sites</h3><p>Service and travel websites with clear packages and easy reservation forms.</p></div><div class="sv"><b>03</b><h3>Learning platforms</h3><p>Interactive sites with tests, checklists and tools that keep visitors engaged.</p></div><div class="sv"><b>04</b><h3>Motion design</h3><p>Scroll effects, reveals and hover details that make a site feel alive.</p></div></div></section>
 <section class="sec" id="ways"><div class="tag">Work together</div><h2>Ways to work together.</h2><p class="pl">Pick the size that fits. Every option is designed and built by me, and quoted to the project.</p><div class="sg">
@@ -269,7 +289,7 @@ footer a:hover{padding-left:10px;color:var(--a)}
 <div class="sv"><b>02</b><h3>Full website</h3><p>Multiple pages with one complete look and feel.</p><ul><li>Home, services and about pages</li><li>Forms and interactive features</li><li>Search-friendly structure</li><li>Responsive on every screen</li></ul></div>
 <div class="sv"><b>03</b><h3>Custom build</h3><p>For stores, booking systems and tools that need extra features.</p><ul><li>Carts and checkout flow</li><li>Booking and enquiry forms</li><li>Interactive tests and tools</li><li>Light and dark themes</li></ul></div>
 </div></section>
-<section class="sec" id="industries"><div class="tag">Industries</div><h2>Built for any business.</h2><p class="pl">These are the kinds of businesses I love building for.</p><div class="tk ind"><span>Fashion &amp; retail</span><span>Travel &amp; tourism</span><span>Education &amp; coaching</span><span>Restaurants &amp; cafés</span><span>Clinics &amp; wellness</span><span>Real estate</span><span>Events &amp; weddings</span><span>Local services</span><span>Photographers &amp; creators</span><span>Fitness &amp; gyms</span><span>Startups</span><span>Personal brands</span></div></section>
+<section class="sec" id="industries"><div class="tag">Industries</div><h2>Built for any business.</h2><p class="pl">These are the kinds of businesses I love building for.</p><div class="tk ind"><span>Fashion &amp; retail</span><span>Travel &amp; tourism</span><span>Education &amp; coaching</span><span>Restaurants &amp; cafés</span><span>Clinics &amp; wellness</span><span>Real estate</span><span>Events &amp; weddings</span><span>Local services</span><span>Photographers &amp; creators</span><span>Fitness &amp; gyms</span><span>Startups</span><span>Personal brands</span><span>Robotics &amp; tech</span><span>Gaming &amp; entertainment</span><span>Film &amp; creative studios</span></div></section>
 <section class="sec" id="deliver"><div class="tag">What you get</div><h2>Everything, end to end.</h2><div class="del">
 <div><b>✦</b><div><h3>A custom design</h3><p>A look and feel made for your brand, not a recycled layout.</p></div></div>
 <div><b>✦</b><div><h3>A responsive build</h3><p>Pages that adapt cleanly from phones to large desktop screens.</p></div></div>
@@ -307,9 +327,15 @@ footer a:hover{padding-left:10px;color:var(--a)}
 <div class="bar"><i id="cb"></i></div><div class="pct" id="ct">0 of 8 ready</div></section>
 <section class="sec rules" id="rules"><div class="tag">The rules</div><h2>Five rules of a great website.</h2><div style="margin-top:30px">
 <p>01 — Make the first five seconds unforgettable.</p><p>02 — Make the next step obvious everywhere.</p><p>03 — Let speed and clarity beat decoration.</p><p>04 — Design for the smallest screen first.</p><p>05 — Ship it, then keep making it better.</p></div></section>
-<section class="insp"><div class="tag">Mindset</div><h2><span>Discipline</span><span>over talent.</span></h2><p>I admire Cristiano Ronaldo for one thing above all: he turned work ethic into greatness. That is how I build. Show up daily, sweat the details, never settle for good enough.</p></section>
+<section class="insp">
+<div class="fi" style="left:4%;top:9%"><svg viewBox="0 0 64 64"><circle class="ic" cx="32" cy="32" r="26"/><path class="ic" d="M32 20 L43 28 L39 41 H25 L21 28 Z"/><path class="ic" d="M32 20 V6 M43 28 L56 24 M39 41 L47 53 M25 41 L17 53 M21 28 L8 24"/></svg></div>
+<div class="fi" style="right:6%;top:12%"><svg viewBox="0 0 64 64"><path class="ic b" d="M20 10 H44 V26 C44 36 38 42 32 42 C26 42 20 36 20 26 Z"/><path class="ic b" d="M20 16 H10 C10 28 15 30 21 30 M44 16 H54 C54 28 49 30 43 30"/><path class="ic b" d="M32 42 V52 M22 56 H42 M26 52 H38"/></svg></div>
+<div class="fi" style="left:11%;bottom:12%"><svg viewBox="0 0 64 64"><path class="ic" d="M22 8 L8 18 L14 28 L20 24 V56 H44 V24 L50 28 L56 18 L42 8 C40 14 24 14 22 8 Z"/><path class="ic" d="M26 32 H38 L31 48"/></svg></div>
+<div class="fi" style="right:12%;bottom:16%"><svg viewBox="0 0 64 64"><path class="ic b" d="M32 6 L39 25 L59 26 L43 38 L49 58 L32 46 L15 58 L21 38 L5 26 L25 25 Z"/></svg></div>
+<div class="fi x" style="left:1%;top:46%"><svg viewBox="0 0 64 64"><path class="ic b" d="M8 46 L12 20 L24 32 L32 14 L40 32 L52 20 L56 46 Z"/><path class="ic b" d="M10 54 H54"/></svg></div>
+<div class="fi x" style="right:2%;top:50%"><svg viewBox="0 0 64 64"><path class="ic" d="M32 6 C34 18 48 24 48 40 C48 51 41 58 32 58 C23 58 16 51 16 40 C16 32 22 28 24 20 C28 24 29 28 29 32 C34 26 34 14 32 6 Z"/></svg></div><div class="tag">Mindset</div><h2><span>Discipline</span><span>over talent.</span></h2><p>I admire Cristiano Ronaldo for one thing above all: he turned work ethic into greatness. That is how I build. Show up daily, sweat the details, never settle for good enough.</p></section>
 <section class="sec faq" id="faq"><div class="tag">FAQ</div><h2>Good questions.</h2><div style="margin-top:30px">
-<div class="q"><button>What kinds of websites do you build?<span>+</span></button><div class="ans"><p>Storefronts with carts, booking and reservation sites, and interactive learning platforms, like the three live projects on this page.</p></div></div>
+<div class="q"><button>What kinds of websites do you build?<span>+</span></button><div class="ans"><p>Storefronts with carts, booking and reservation sites, and interactive learning platforms, like the live projects on this page.</p></div></div>
 <div class="q"><button>Will my site work on phones?<span>+</span></button><div class="ans"><p>Yes. I build every layout to adapt from small phone screens to wide desktop monitors.</p></div></div>
 <div class="q"><button>Where are your sites hosted?<span>+</span></button><div class="ans"><p>My live projects run on GitHub Pages, which keeps them fast, simple and easy to maintain.</p></div></div>
 <div class="q"><button>Can you add animation like this page?<span>+</span></button><div class="ans"><p>Absolutely. Scroll effects, reveals and hover details are some of my favourite parts of the job.</p></div></div>
@@ -329,7 +355,7 @@ footer a:hover{padding-left:10px;color:var(--a)}
 </main>
 <footer>
 <div class="fg"><div><h5>MORTIFER</h5><p>Affan — web developer and builder. Designing, coding and shipping websites that feel premium.</p></div>
-<div><h5>PROJECTS</h5><a href="https://mortifer-inferno.github.io/my-shop-demo-advanced" target="_blank" rel="noopener">Modestia Dux</a><a href="https://mortifer-inferno.github.io/kayal-taxi" target="_blank" rel="noopener">Urban Cabs</a><a href="https://mortifer-inferno.github.io/oltera" target="_blank" rel="noopener">Oltera Language Studio</a></div>
+<div><h5>PROJECTS</h5><a href="https://mortifer-inferno.github.io/my-shop-demo-advanced" target="_blank" rel="noopener">Modestia Dux</a><a href="https://mortifer-inferno.github.io/kayal-taxi" target="_blank" rel="noopener">Urban Cabs</a><a href="https://mortifer-inferno.github.io/oltera" target="_blank" rel="noopener">Oltera Language Studio</a><a href="https://mortifer-inferno.github.io/void/" target="_blank" rel="noopener">VOID // 01</a><a href="https://mortifer-inferno.github.io/neuronix/" target="_blank" rel="noopener">Neuronix</a><a href="https://mortifer-inferno.github.io/gta6-intro/" target="_blank" rel="noopener">GTA VI Intro (fan concept)</a><a href="https://mortifer-inferno.github.io/noctis/" target="_blank" rel="noopener">NOCTIS</a></div>
 <div><h5>CONNECT</h5><a href="https://github.com/mortifer-inferno" target="_blank" rel="noopener">GitHub · mortifer-inferno</a><a href="mailto:mohammed.affanvh@gmail.com">mohammed.affanvh@gmail.com</a><a href="tel:+918129763926">+91 8129763926</a><a href="#work">Work</a><a href="#top" id="up">Back to top ↑</a></div></div>
 <div class="big" id="big">MORTIFER</div>
 <div class="cr">Designed, coded & built by <b>MORTIFER (Affan)</b> · Animations powered by GSAP · © 2026 All rights reserved</div>
@@ -406,6 +432,10 @@ pr("store",false);
 document.querySelectorAll("#pp button").forEach(function(b){b.addEventListener("click",function(){document.querySelectorAll("#pp button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");pr(b.dataset.k,true)})});
 gsap.from(".pbox",{y:60,opacity:0,duration:.9,scrollTrigger:{trigger:".pbox",start:"top 88%"}});
 gsap.utils.toArray(".rules p").forEach(function(r){gsap.to(r,{opacity:1,ease:"none",scrollTrigger:{trigger:r,start:"top 80%",end:"top 45%",scrub:true}})});
+document.querySelectorAll(".fi").forEach(function(f,i){var sv=f.querySelector("svg");
+gsap.to(sv,{y:gsap.utils.random(-16,16),rotation:gsap.utils.random(-12,12),duration:gsap.utils.random(2.2,4),ease:"sine.inOut",repeat:-1,yoyo:true,delay:i*.2});
+gsap.from(f,{scale:0,rotation:-90,opacity:0,duration:.9,ease:"back.out(2)",delay:i*.1,scrollTrigger:{trigger:".insp",start:"top 70%"}});
+gsap.to(f,{yPercent:gsap.utils.random(-60,60),ease:"none",scrollTrigger:{trigger:".insp",start:"top bottom",end:"bottom top",scrub:true}})});
 gsap.from(".insp h2 span",{yPercent:100,opacity:0,stagger:.2,duration:1.1,ease:"power4.out",scrollTrigger:{trigger:".insp",start:"top 70%"}});
 gsap.from(".insp .tag,.insp p",{y:50,opacity:0,stagger:.2,duration:1,scrollTrigger:{trigger:".insp",start:"top 65%"}});
 gsap.utils.toArray(".q").forEach(function(q){var a=q.querySelector(".ans");q.querySelector("button").addEventListener("click",function(){var o=q.classList.toggle("o");gsap.to(a,{height:o?"auto":0,duration:.5,ease:"power3.inOut",onComplete:function(){ScrollTrigger.refresh()}})})});
@@ -418,7 +448,7 @@ var rg=document.getElementById("ring");gsap.set([cur,rg],{xPercent:-50,yPercent:
 var rx=gsap.quickTo(rg,"x",{duration:.5,ease:"power3"}),ry=gsap.quickTo(rg,"y",{duration:.5,ease:"power3"});
 if(matchMedia("(pointer:fine)").matches)document.documentElement.classList.add("cc");
 var gl=document.getElementById("glow");gsap.set(gl,{xPercent:-50,yPercent:-50,x:innerWidth/2,y:innerHeight*.35});var gx=gsap.quickTo(gl,"x",{duration:.7,ease:"power3"}),gy=gsap.quickTo(gl,"y",{duration:.7,ease:"power3"});
-var ws=["I build websites that people remember.","Fashion. Travel. Education. Shipped live.","Designed, coded and launched by one person."],wi=0,ci=0,dl=false,tw=document.getElementById("tw");
+var ws=["I build websites that people remember.","Fashion. Travel. Robotics. Cinema. Shipped live.","Designed, coded and launched by one person."],wi=0,ci=0,dl=false,tw=document.getElementById("tw");
 function tick(){var w=ws[wi];tw.textContent=w.slice(0,ci);if(!dl&&ci<w.length){ci++;setTimeout(tick,55)}else if(!dl){dl=true;setTimeout(tick,1500)}else if(ci>0){ci--;setTimeout(tick,25)}else{dl=false;wi=(wi+1)%ws.length;setTimeout(tick,300)}}
 setTimeout(tick,2600);
 var lx=0,ly=0,shown=false;addEventListener("pointermove",function(e){if(!shown){shown=true;gsap.to([cur,rg],{opacity:1,duration:.3})}qx(e.clientX);qy(e.clientY);gx(e.clientX);gy(e.clientY);rx(e.clientX);ry(e.clientY);if(Math.hypot(e.clientX-lx,e.clientY-ly)>16){lx=e.clientX;ly=e.clientY;trail(e.clientX,e.clientY)}});
