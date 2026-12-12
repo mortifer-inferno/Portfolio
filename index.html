@@ -7,8 +7,6 @@
 <meta name="description" content="MORTIFER (Affan) is a web developer building animated, mobile-friendly websites: online stores, taxi and tour booking sites and IELTS learning platforms. See live projects and get in touch.">
 <meta name="keywords" content="MORTIFER web developer, mortifer web developer, MORTIFER portfolio, Affan web developer, hire MORTIFER, MORTIFER, mortifer, Affan, mortifer-inferno, mortifer-inferno github, web developer, freelance web developer, website designer, frontend developer, web developer portfolio, portfolio website, GSAP animation, animated website, responsive website design, custom website, landing page design, web design services, hire web developer, website developer India, e-commerce website, online store website, fashion store website, Modestia Dux, luxury fashion store, shopping cart website, taxi booking website, Kerala taxi, Kerala tour packages, Urban Cabs, Kochi cab, airport taxi Kerala, chauffeur car rental, cab booking website, IELTS coaching website, IELTS preparation, IELTS practice test, IELTS writing checker, study abroad consultant, study abroad website, visa checklist, Oltera Language Studio, language studio website, GitHub Pages website, VOID 01 scroll experience, Neuronix robotics website, robotics website design, Three.js 3D website, interactive 3D website, 3D scroll experience, interactive 3D film, Noctis 3D film, GTA VI fan concept website">
 <meta name="author" content="MORTIFER (Affan)">
-<link rel="canonical" href="https://mortifer-inferno.github.io/">
-<meta property="og:url" content="https://mortifer-inferno.github.io/">
 <meta name="google-site-verification" content="R-SHiugMUBb0_GUMqrOgNwIX_E6ATP0AJtIbn6kDp38" />
 <meta name="application-name" content="MORTIFER Portfolio">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -212,6 +210,9 @@ footer a:hover{padding-left:10px;color:var(--a)}
 .ic{fill:none;stroke:var(--a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .ic.b{stroke:var(--b)}
 @media(max-width:820px){.fi{width:42px;height:42px}.fi.x{display:none}}
+.fp{position:absolute;width:86px;height:86px;border-radius:50%;overflow:hidden;border:2px solid var(--a);box-shadow:0 10px 30px rgba(0,0,0,.35);background:var(--card)}
+.fp img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:820px){.fp{width:56px;height:56px}.fp.x{display:none}}
 .q{border-top:1px solid var(--line)}
 .q button{all:unset;cursor:pointer;display:flex;justify-content:space-between;width:100%;padding:24px 0;font-size:1.2rem;font-weight:700;box-sizing:border-box}
 .q button span{color:var(--a);font-size:1.6rem;transition:.3s}
@@ -328,6 +329,11 @@ footer a:hover{padding-left:10px;color:var(--a)}
 <section class="sec rules" id="rules"><div class="tag">The rules</div><h2>Five rules of a great website.</h2><div style="margin-top:30px">
 <p>01 — Make the first five seconds unforgettable.</p><p>02 — Make the next step obvious everywhere.</p><p>03 — Let speed and clarity beat decoration.</p><p>04 — Design for the smallest screen first.</p><p>05 — Ship it, then keep making it better.</p></div></section>
 <section class="insp">
+<div class="fp" style="left:15%;top:33%"><img src="ronaldo-1.jpg" alt="Cristiano Ronaldo" loading="lazy" onerror="this.parentNode.remove()"></div>
+<div class="fp" style="right:16%;top:35%"><img src="ronaldo-2.jpg" alt="Cristiano Ronaldo" loading="lazy" onerror="this.parentNode.remove()"></div>
+<div class="fp" style="left:25%;bottom:3%"><img src="ronaldo-3.jpg" alt="Cristiano Ronaldo" loading="lazy" onerror="this.parentNode.remove()"></div>
+<div class="fp x" style="right:27%;bottom:2%"><img src="ronaldo-4.jpg" alt="Cristiano Ronaldo" loading="lazy" onerror="this.parentNode.remove()"></div>
+<div class="fp x" style="left:31%;top:2%"><img src="ronaldo-5.jpg" alt="Cristiano Ronaldo" loading="lazy" onerror="this.parentNode.remove()"></div>
 <div class="fi" style="left:4%;top:9%"><svg viewBox="0 0 64 64"><circle class="ic" cx="32" cy="32" r="26"/><path class="ic" d="M32 20 L43 28 L39 41 H25 L21 28 Z"/><path class="ic" d="M32 20 V6 M43 28 L56 24 M39 41 L47 53 M25 41 L17 53 M21 28 L8 24"/></svg></div>
 <div class="fi" style="right:6%;top:12%"><svg viewBox="0 0 64 64"><path class="ic b" d="M20 10 H44 V26 C44 36 38 42 32 42 C26 42 20 36 20 26 Z"/><path class="ic b" d="M20 16 H10 C10 28 15 30 21 30 M44 16 H54 C54 28 49 30 43 30"/><path class="ic b" d="M32 42 V52 M22 56 H42 M26 52 H38"/></svg></div>
 <div class="fi" style="left:11%;bottom:12%"><svg viewBox="0 0 64 64"><path class="ic" d="M22 8 L8 18 L14 28 L20 24 V56 H44 V24 L50 28 L56 18 L42 8 C40 14 24 14 22 8 Z"/><path class="ic" d="M26 32 H38 L31 48"/></svg></div>
@@ -436,6 +442,9 @@ document.querySelectorAll(".fi").forEach(function(f,i){var sv=f.querySelector("s
 gsap.to(sv,{y:gsap.utils.random(-16,16),rotation:gsap.utils.random(-12,12),duration:gsap.utils.random(2.2,4),ease:"sine.inOut",repeat:-1,yoyo:true,delay:i*.2});
 gsap.from(f,{scale:0,rotation:-90,opacity:0,duration:.9,ease:"back.out(2)",delay:i*.1,scrollTrigger:{trigger:".insp",start:"top 70%"}});
 gsap.to(f,{yPercent:gsap.utils.random(-60,60),ease:"none",scrollTrigger:{trigger:".insp",start:"top bottom",end:"bottom top",scrub:true}})});
+document.querySelectorAll(".fp").forEach(function(f,i){
+gsap.to(f,{y:gsap.utils.random(-14,14),duration:gsap.utils.random(2.4,4),ease:"sine.inOut",repeat:-1,yoyo:true,delay:i*.25});
+gsap.from(f,{scale:0,opacity:0,duration:.9,ease:"back.out(2)",delay:.2+i*.1,scrollTrigger:{trigger:".insp",start:"top 70%"}})});
 gsap.from(".insp h2 span",{yPercent:100,opacity:0,stagger:.2,duration:1.1,ease:"power4.out",scrollTrigger:{trigger:".insp",start:"top 70%"}});
 gsap.from(".insp .tag,.insp p",{y:50,opacity:0,stagger:.2,duration:1,scrollTrigger:{trigger:".insp",start:"top 65%"}});
 gsap.utils.toArray(".q").forEach(function(q){var a=q.querySelector(".ans");q.querySelector("button").addEventListener("click",function(){var o=q.classList.toggle("o");gsap.to(a,{height:o?"auto":0,duration:.5,ease:"power3.inOut",onComplete:function(){ScrollTrigger.refresh()}})})});
